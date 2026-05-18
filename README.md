@@ -37,9 +37,11 @@ Analisis ini bertujuan untuk mendukung **pemerataan pendidikan tinggi** sesuai d
 
 ```
 ├── Analisis_Pemerataan_Pendidikan_Tinggi_di_Indonesia.ipynb   # Notebook analisis utama
-├── MAGANG.pbix                                                 # Dashboard Power BI
+├── MAGANG.pbix                                                  # Dashboard Power BI
+├── README.md
+├──                                               # Dashboard Power BI
 ├── Analisis_Minat_Program_Studi_di_Indonesia__SNPBUTBK_.pptx  # Presentasi hasil analisis
-└── README.md
+└── 
 ```
 
 ---
