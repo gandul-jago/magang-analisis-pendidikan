@@ -36,12 +36,12 @@ Analisis ini bertujuan untuk mendukung **pemerataan pendidikan tinggi** sesuai d
 ## 📁 Struktur Repository
 
 ```
-├── Analisis_Pemerataan_Pendidikan_Tinggi_di_Indonesia.ipynb   # Notebook analisis utama
-├── MAGANG.pbix                                                  # Dashboard Power BI
-├── README.md
-├──                                               # Dashboard Power BI
-├── Analisis_Minat_Program_Studi_di_Indonesia__SNPBUTBK_.pptx  # Presentasi hasil analisis
-└── 
+├── Analisis Minat Program Studi di Indonesia (SNPBUTBK).pptx   # power point penjelasan
+├── Analisis_Pemerataan_Pendidikan_Tinggi_di_Indonesia.ipynb # ipynb
+├── MAGANG.pbix    # Dashboard Power BI
+├── README.md                                           
+├── snbt_2026_prodi_complete.csv # dataset mentah kaggle
+└── snpmb_clean.csv #dataset siap pakai dan ada FE
 ```
 
 ---
